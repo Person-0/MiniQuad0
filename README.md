@@ -22,6 +22,14 @@ The quad that I am building using this flight controller board has the following
 - Radiomaster XR1 ELRS Receiver
 
 ## Flight Controller PCB
+> All the KiCAD files are available in [**/PCB/MiniQuad0/**](./PCB/MiniQuad0/) <br>
+> The exported gerber file is available in [/PCB/](./PCB/) as [gerber.zip](./PCB/gerber.zip)
+
+The PCB has a 4 layer stackup: `Signals - Ground Plane - Power Plane - Signals`, with 2.54mm PinHeader connectors for motors and the optional magnetometer. Unused GPIOs have solder pads on the underside of the board.
+
+<img src="assets/pcbpreview1.png" width="512px">
+<img src="assets/pcbpreview2.png" width="512px">
+<img src="assets/pcbpreview3.png" width="512px">
 
 ## Custom Frame
 > All the `.step` files are available in [**/CAD/exports**](./CAD/exports/) <br>
@@ -65,7 +73,7 @@ Total cost comes out to be `~152.27 USD` or `13,843 INR`.
 ## Quad build
 
 ### Frame
-- Download all the `.step` files in [**CAD/prints**](./CAD/prints)
+- Download all the `.step` files in [CAD/prints](./CAD/prints)
 - Slice them in a slicer of your choice (I used the stock Anycubic slicer for my Cobra X)
 - Now if you have stuff like `PA6-CF (Carbon-Fiber Nylon)` or `PETG-CF` go ahead and print everything in that, otherwise:
     - Print the Main frame body (top, bottom) in PETG (you may use PLA but PETG will not break as easily as PLA in crashes and since the arms are tightly joined together it should not have a great effect on gyro noise).
@@ -88,5 +96,11 @@ Total cost comes out to be `~152.27 USD` or `13,843 INR`.
 - If a motor spins in the opposite direction, swap any two wire connections. Ensure that you add heatshrinks or electrical tape for all the exposed solder joints to prevent accidental shorts.
 - Now you're good to go! Add the propellers keeping the directions (CW/CCW) in mind and
 - Fly!! you can configure betaflight according to your needs :D
+
+## Credits
+- [betaflight](https://betaflight.com/): free, open-source flight control software for every kind of drone.
+- [Optimunn/mp92plus](https://github.com/Optimunn/mp92plus/): really cool MPU9250 (MPU6500) driver for Pico C/CPP SDK using I2C or SPI.
+    - [MIT License](https://github.com/Optimunn/mp92plus/blob/main/LICENSE.md)
+    - [located here in the test firmware](./firmware/pico2_test/libs/mp92plus/).
 
 ## 😼💖
