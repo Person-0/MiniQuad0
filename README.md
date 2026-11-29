@@ -3,6 +3,7 @@ Tiny Brushless Quadcopter, smaller and simpler version of Quad0.<br>
 Custom flight controller with self-assembly in mind.
 
 <img src="assets/fcImg.png" width="512px">
+<img src="assets/render1.png" width="512px">
 
 ## What is this?
 **MiniQuad0** is a brushless quadcopter flight controller with the following specs:
@@ -55,8 +56,6 @@ Total cost comes out to be `~152.27 USD` or `13,843 INR`.
 - The PCB is a 4 layer PCB with dimensions `38.52mm` x `51.25mm`. The gerber file is available in [/PCB/](./PCB/) as [gerber.zip](./PCB/gerber.zip).
 - You can use any PCB fab service (eg. [jlcpcb.com](https://jlcpcb.com/)), I will be using [lioncircuits.com](https://www.lioncircuits.com/) since it has a reasonable price, fast turnover and the added benefit of avoiding customs duties since it's based in India.
 - All other components have their product links in the [BOM.csv](./bom.csv) file.
-
-<br>
 
 ---
 
