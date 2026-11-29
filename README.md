@@ -4,6 +4,7 @@ Custom flight controller with self-assembly in mind.
 
 <img src="assets/fcImg.png" width="512px">
 <img src="assets/render1.png" width="512px">
+<img src="assets/render2.png" width="512px">
 
 ## What is this?
 **MiniQuad0** is a brushless quadcopter flight controller with the following specs:
