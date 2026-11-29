@@ -95,7 +95,7 @@ Total cost comes out to be `~152.27 USD` or `13,843 INR`.
 - Attach the ESC servo connector to the motor connectors in the flight controller, solder the receiver to the flight controller board using the reciever connectors.
 - Add the Main frame top body placing the mounting holes in the outer motor arm screws which we have not yet screwed nuts into, screw the nuts for the outer arm screws to secure the top body in place.
 - Do not add propellers yet. Connect the battery and verify whether all the motors beep properly, and that the flight controller booted. Connect/pair the transmitter and test the motors.
-- If everything works fine, flash betaflight and test all stuff again.
+- If everything works fine, flash betaflight (more on this in the [firmware/betaflight](./firmware/betaflight/) directory) and test all stuff again.
 - If a motor spins in the opposite direction, swap any two wire connections. Ensure that you add heatshrinks or electrical tape for all the exposed solder joints to prevent accidental shorts.
 - Now you're good to go! Add the propellers keeping the directions (CW/CCW) in mind and
 - Fly!! you can configure betaflight according to your needs :D
