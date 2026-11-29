@@ -61,6 +61,10 @@ Total cost comes out to be `~152.27 USD` or `13,843 INR`.
 ---
 
 # Assembly Instructions
+
+> Note that these instructions will be updated after I recieve my PCB and build the quad myself. Currently the firmware part is only for a test quad build I'm doing before the PCB arrives which has different components from what the actual project will be using. If you do not know what you're doing, please do not attempt to follow the instructions directly until I receive my PCB and update this accordingly to ensure everything works properly.<br>
+> Currently I'm just using a MPU6500 breakout for an IMU and a Pico 2 full size devboard with direct connections and no PCB.
+
 ## Flight Controller PCB
 
 - Prepare all the required tools and the components that need to be soldered. Ensure everything you will ever need is nearby within your reach to avoid mishaps during soldering.
