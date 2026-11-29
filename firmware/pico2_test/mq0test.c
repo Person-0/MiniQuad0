@@ -63,7 +63,7 @@ void elrsStuff() {
 int main() {
     stdio_init_all();
 
-    //elrsSetup();
+    elrsSetup();
 
     if(setup_imu() > 0) {
         printf("imu setup err!\n");
@@ -71,7 +71,7 @@ int main() {
     }
     
     while (true) {
-        //elrsStuff();
+        elrsStuff();
         float imu_data[6];
         read_imu(imu_data);
         printf("imu read: ");
