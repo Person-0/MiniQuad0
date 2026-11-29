@@ -11,7 +11,7 @@ Currently, It has the following features:
 
 ## Modifications
 
-You can comment out:
+You can comment out the following stuff in [mq0test.c](./mq0test.c):
 - `elrsSetup()`, `elrsStuff()` -> disable receiver reading
 - `setup_imu()` if statement block and line `75` to line `81` -> disable MPU6500 reading
 
