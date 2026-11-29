@@ -68,6 +68,7 @@ Total cost comes out to be `~152.27 USD` or `13,843 INR`.
 - Solder all the SMD components first with proper care. You can use this [youtube video by sparkfun](https://www.youtube.com/watch?v=It2eLGzGm_I) as a soldering guide for SMD components.
 - Now solder the XIAO rp2350 MCU directly onto the boards (no headers) using the castellated vias. You can use this [youtube video by sparkfun](https://www.youtube.com/watch?v=rGvvwXrv310) as a soldering guide for castellated vias (exactly what we need to do).
 - Finally solder all the through hole stuff (PinHeaders)
+- Do this only if you're using a receiver that works with 3.3v signal (the one I am using does, normal ELRS receivers should, but please confirm this with your receiver. My radiomaster XR1 powers using 5V but has 3.3V signal logic level): Short the receiver pads as written on the underside of the board (J22, J23 solder pads) using solder.
 - Finished! You can connect the ESC servo connectors to the Motor output PinHeaders. You may also solder the magnetometer if needed.
 
 ## Quad build
@@ -80,15 +81,17 @@ Total cost comes out to be `~152.27 USD` or `13,843 INR`.
     - Print the remaining stuff (drone arms) in PLA since it does not flex and is stiff. This helps with gyro noise reduction.
 
 ### Electronics
+- Ensure you properly followed all steps mentioned in the Flight Controller PCB section before continuing below.
 - Test the power distribution board using a multimeter to ensure it's working as intended. Solder the male XT60 connector onto the board.
 - Test the flight controller PCB using the test firmware (more on this in the [firmware/pico2_test](./firmware/pico2_test/) directory) after connecting the receiver. Don't flash betaflight yet.
+- Note that the battery indication will not work yet, since it requires the battery VBAT to be connected to the board. This will be done later while building the quad.
 
 ### Build
 - Attach the motors and ESC to the arms. Use zipties to secure ESCs in place.
 - Solder the motors to the ESCs. Do not cover the solder joints yet, as you might need to reverse the motor's direction by swapping 2 wire connections.
 - Insert the Screw (Arm -> Main frame bottom body) for all 4 arms to hold them in place. Screw the nuts for the inner screws only.
-- Slide the power distribution board into the mounting rod in the main frame bottom body. Connect the ESCs to **Vin** and **GND** appropriately. Solder wire from the power distribution board's BEC (**5V** and **GND**) with free ends for connecting to the flight controller.
-- Slide the flight controller PCB onto the same mounting rod, but with a vertical separator with enough clearance to prevent unwanted connections or shorts from the flight controller and power distribution board. Solder the **5V** and **GND** from the power distribution board's BEC to the Power connections on the flight controller using the previously left wires.
+- Slide the power distribution board into the mounting rod in the main frame bottom body. Connect the ESCs to **Vin** and **GND** appropriately. Solder wires from the power distribution board's BEC (**5V** and **GND**) with free ends for connecting to the flight controller. Solder another single wire to any pad that is connected to VBAT, battery's raw power (+) terminal. 
+- Slide the flight controller PCB onto the same mounting rod, but with a vertical separator with enough clearance to prevent unwanted connections or shorts from the flight controller and power distribution board. Solder the **5V** and **GND** from the power distribution board's BEC to the Power connections on the flight controller using the previously left wires. Solder the VBAT wire to the VBAT pad next to the MCU on the flight controller.
 - Attach the ESC servo connector to the motor connectors in the flight controller, solder the receiver to the flight controller board using the reciever connectors.
 - Add the Main frame top body placing the mounting holes in the outer motor arm screws which we have not yet screwed nuts into, screw the nuts for the outer arm screws to secure the top body in place.
 - Do not add propellers yet. Connect the battery and verify whether all the motors beep properly, and that the flight controller booted. Connect/pair the transmitter and test the motors.
