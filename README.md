@@ -28,7 +28,7 @@ The quad that I am building using this flight controller board has the following
 > The exported gerber file is available in [/PCB/](./PCB/) as [gerber.zip](./PCB/gerber.zip)
 
 The PCB has a 4 layer stackup: `Signals - Ground Plane - Power Plane - Signals`, with 2.54mm PinHeader connectors for motors and the optional magnetometer. Unused GPIOs have solder pads on the underside of the board.
-
+<img src="assets/pcbschempreview.png" width="512px">
 <img src="assets/pcbpreview1.png" width="512px">
 <img src="assets/pcbpreview2.png" width="512px">
 <img src="assets/pcbpreview3.png" width="512px">
