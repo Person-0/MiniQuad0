@@ -7,7 +7,9 @@ Custom flight controller with self-assembly in mind.
 <img src="assets/render2.png" width="512px">
 
 ## What is this?
-**MiniQuad0** is a brushless quadcopter flight controller with the following specs:
+**MiniQuad0** is a brushless quadcopter flight controller that is supposed to be easier to self-assemble using a SMD rework station (hot air gun) or hotplate. The reason why I made this is because Quad0 was made using jlcpcb parts which are either not available in my region (India) or cost too much to order, and, getting PCBA from jlcpcb gets a quote of >100$ ontop of which custom duties would be levied (which would be no less than 30% of the total). Hence, this board uses parts which can be locally sourced and self assembled with no custom duties.
+
+It has the following specs:
 - LSM6DSO Accelerometer / Gyroscope
 - XIAO RP2350 Microcontroller
 - BMP280 barometer
