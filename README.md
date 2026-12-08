@@ -1,5 +1,5 @@
 # **MiniQuad0**
-Tiny Brushless Quadcopter, smaller and simpler version of Quad0.<br>
+5" Brushless Quadcopter, smaller and simpler version of Quad0.<br>
 Custom flight controller with self-assembly in mind.
 
 <img src="assets/fcImg.png" width="512px">
